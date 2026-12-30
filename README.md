@@ -1,0 +1,1 @@
+Parses added iCalendar lines piped from git diff on stdin, pivots event fields into deterministically sorted records, and writes compact JSON to stdout.
